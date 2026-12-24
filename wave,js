@@ -1,0 +1,22 @@
+const sequenceSum = (begin, end, step) => {
+
+    return begin > end ? 0 : (() => {
+
+        let sum = 0
+
+        while (begin <= end) {
+  
+           sum += begin
+            begin += step
+           
+        }
+
+        return sum
+    })()
+
+
+
+};
+
+
+console.log(sequenceSum());
